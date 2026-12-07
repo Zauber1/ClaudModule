@@ -1,0 +1,13 @@
+{
+  "folders": [
+	{
+		"name": "ClaudModule",
+		"path": ".."
+	},
+	{
+		"name": ".aws",
+		"path": "../../.aws"
+	}
+],
+  "settings": {}
+}
